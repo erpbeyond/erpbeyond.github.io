@@ -3,53 +3,29 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="ERPBeyond HIMS -- Hospital Information Management System built on ERPNext v15 + Frappe Health. OPD, IPD, Laboratory, Radiology/PACS, Pharmacy, Vaccination, Billing, HR & Supply Chain, with ICD-11, SNOMED CT, LOINC and HL7 FHIR built in.">
-<meta name="keywords" content="HIMS, Hospital Information Management System, ERPNext, Frappe Health, PACS, Radiology, Laboratory, LIS, Pharmacy, Vaccination, FHIR, ICD-11">
-<title>HIMS -- Hospital Information Management System | ERPBeyond</title>
-<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Montserrat:wght@600;700;800&display=swap" rel="stylesheet">
+<meta name="description" content="Hospital Information Management System by ERPBeyond: OPD, IPD, laboratory, radiology, pharmacy, billing, HR and supply chain with clinical data standards.">
+<link rel="canonical" href="https://erpbeyond.net/hims.html">
+<title>HIMS | Hospital Information Management System | ERPBeyond</title>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Montserrat:wght@600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
 <link rel="icon" type="image/png" href="assets/img/favicon.png">
 <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
 <meta name="theme-color" content="#0A1F44">
-<link rel="stylesheet" href="assets/css/site.css">
+<link rel="stylesheet" href="assets/css/home.css">
+<link rel="stylesheet" href="assets/css/inner.css">
 </head>
 <body>
-
-<!-- NAV -->
-<nav>
-  <div class="nav-inner">
-    <a href="index.html" class="nav-logo">
-      <img src="assets/img/ERPBeyond_logo.png" alt="ERPBeyond" onerror="this.style.display='none'">
-      <div>
-        <div style="font-weight:800;font-size:17px;color:var(--primary);letter-spacing:-0.5px;line-height:1.1">ERPBeyond</div>
-        <div style="font-size:10px;color:var(--accent);font-weight:700;letter-spacing:1px;text-transform:uppercase">Real Business Value</div>
-      </div>
-    </a>
-    <ul class="nav-links">
-      <li><a href="index.html#about">About</a></li>
-      <li><a href="index.html#services">Services</a></li>
-      <li><a href="hims.html" style="color:var(--accent)">HIMS</a></li>
-      <li><a href="university.html">University</a></li>
-      <li><a href="index.html#industries">Industries</a></li>
-      <li><a href="index.html#knowledge">Knowledge</a></li>
-      <li><a href="index.html#social">Connect</a></li>
-      <li><a href="index.html#contact" class="nav-cta">Get In Touch</a></li>
-    </ul>
-    <button class="hamburger" onclick="toggleMenu()" aria-label="Menu">
-      <span></span><span></span><span></span>
-    </button>
-  </div>
-</nav>
-<div class="mobile-menu" id="mobileMenu">
-  <a href="index.html#about">About</a>
-  <a href="index.html#services">Services</a>
-  <a href="hims.html">HIMS</a>
-  <a href="university.html">University</a>
-  <a href="index.html#industries">Industries</a>
-  <a href="index.html#knowledge">Knowledge Hub</a>
-  <a href="index.html#contact">Get In Touch</a>
-</div>
-
+<div class="topbar"><div class="wrap">
+<div class="l"><a href="tel:+923335182440"><i class="fas fa-phone"></i><b>+92-333-5182440</b></a><a href="mailto:erp.beyond@gmail.com"><i class="fas fa-envelope"></i>erp.beyond@gmail.com</a></div>
+<div class="r"><a href="https://linkedin.com/company/erpbeyond" target="_blank" rel="noopener">LinkedIn</a><a href="https://youtube.com/@erpbeyond" target="_blank" rel="noopener">YouTube</a><a href="https://whatsapp.com/channel/0029Vb7abvJIHphQD849Ap0E" target="_blank" rel="noopener">WhatsApp Channel</a></div></div></div>
+<header class="header"><div class="wrap">
+<a class="brand" href="index.html"><img src="assets/img/ERPBeyond_logo.png" alt="ERPBeyond"><div><div class="n">ERPBeyond</div><div class="t">REAL BUSINESS VALUE</div></div></a>
+<nav class="menu" id="menu" aria-label="Main">
+<a href="index.html" >Home</a><a href="index.html#about">About</a><a href="index.html#services">Services</a><a href="hims.html" class="on">HIMS</a><a href="university.html">University</a><a href="index.html#industries">Sectors</a><a href="index.html#knowledge">Knowledge</a><a href="index.html#social">Connect</a>
+<a class="btn amber m-only" href="index.html#contact">Free Consultation</a></nav>
+<a class="btn amber d-only" href="index.html#contact">Free Consultation</a>
+<button class="burger" id="burger" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
+</div></header>
 <!-- PAGE HERO -->
 <section class="page-hero">
   <div class="page-hero-inner">
@@ -320,31 +296,5 @@
   </div>
 </section>
 
-<!-- FOOTER -->
-<footer>
-  <div class="footer-grid">
-    <div class="footer-brand">
-      <img src="assets/img/ERPBeyond_logo.png" alt="ERPBeyond" onerror="this.style.display='none'">
-      <p style="margin-top:8px">Beyond ERP. Real Business Value.<br>Enterprise IT consultancy specializing in ERPNext, Tryton GNU Health, and digital transformation.</p>
-    </div>
-    <div class="footer-col">
-      <h4>Explore</h4>
-      <ul>
-        <li><a href="index.html#services">All Services</a></li>
-        <li><a href="university.html">University Core</a></li>
-        <li><a href="index.html#industries">Industries</a></li>
-        <li><a href="index.html#contact">Contact Us</a></li>
-      </ul>
-    </div>
-  </div>
-  <div class="footer-bottom">
-    <p>&copy; 2026 ERPBeyond. All Rights Reserved.</p>
-    <p>erp.beyond@gmail.com &nbsp;|&nbsp; +92-333-5182440 &nbsp;|&nbsp; erpbeyond.net</p>
-  </div>
-</footer>
-
-<script>
-function toggleMenu(){document.getElementById('mobileMenu').classList.toggle('open');}
-</script>
-</body>
-</html>
+<script>(function(){var b=document.getElementById("burger"),m=document.getElementById("menu");b.addEventListener("click",function(){var o=m.classList.toggle("open");b.setAttribute("aria-expanded",o)});})();</script>
+</body></html>
